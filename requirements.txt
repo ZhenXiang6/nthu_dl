@@ -1,0 +1,27 @@
+# Pinned to the versions that produced submission.csv (2026-09-25).
+# PyTorch (needed by the labs, not by the competition pipeline) is installed separately:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# Course rule: no TensorFlow/Keras. Competition rule: no pretrained models (sentence-transformers, transformers, ...).
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+catboost==1.2.10
+beautifulsoup4==4.15.0
+lxml==6.1.3
+kagglehub==1.0.2
+matplotlib==3.11.2
+ipykernel==7.4.0
+# comp2 (object detection): augmentation, and the course's evaluate.py needs cv2 + cryptography
+opencv-python-headless==5.0.0.93
+cryptography==50.0.2
+# Lab 14 (lab1209, Q-learning/SARSA on Flappy Bird): pygame, moviepy 1.x (2.x dropped moviepy.editor), nbconvert to execute the notebook.
+# PLE has no PyPI release and a plain pip install drops its image assets, so install it editable from a clone:
+#   git clone https://github.com/ntasfi/PyGame-Learning-Environment ~/.cache/nthu_dl/lab1209/PyGame-Learning-Environment
+#   pip install -e ~/.cache/nthu_dl/lab1209/PyGame-Learning-Environment
+pygame==2.6.1
+moviepy==1.0.3
+nbconvert==7.17.2
+# Lab 15 (lab1216, PPO + GAE on Flappy Bird frames): the lab's preprocessing uses skimage.transform.
+scikit-image==0.26.0

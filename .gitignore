@@ -1,0 +1,15 @@
+# Whitelist: only our own notebooks and code are tracked. Datasets, checkpoints,
+# course handouts and the team competitions (comp2, comp3) stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/lab*/
+/lab*/*
+!/lab*/Lab*.ipynb
+!/lab1022/lab11_1_lib_torch.py
+!/lab1209/rl_code.py
+!/comp1/
+/comp1/*
+!/comp1/parse.py
+!/comp1/train*.py
